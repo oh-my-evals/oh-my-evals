@@ -1,0 +1,30 @@
+schema: spec-driven
+
+context: |
+  Language: English. Write all files in English.
+  Oh My Evals is a proposed local evaluation framework, not the evals-baseline checker.
+  Keep the detailed plan and acceptance criteria in this repository. GitHub Projects
+  tracks outcomes and dependencies, not a second copy of the requirements.
+  Active change deltas describe intended behavior. Main specs describe only verified,
+  delivered behavior. Planning completion does not authorize implementation or release.
+  Use synthetic examples. Do not include secrets, private traces or workstation paths.
+
+rules:
+  proposal:
+    - Name the user problem, exclusions, affected users and capability boundaries.
+  design:
+    - Explain decisions, alternatives, failure modes and choices that need owner approval.
+  specs:
+    - Describe observable outcomes with SHALL or MUST and explicit WHEN and THEN scenarios.
+    - Cover failure, missing evidence and authorization boundaries where relevant.
+  tasks:
+    - Group work by outcome and include the evidence needed to close each task.
+    - Keep unfinished work unchecked. Distinguish measurements from proposed targets.
+
+operations:
+  apply:
+    guidance:
+      - Wait for explicit owner approval of the change and task scope before implementing.
+  archive:
+    guidance:
+      - Verify shipped behavior and reconcile the spec map before archiving on request.
